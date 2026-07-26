@@ -1,0 +1,4 @@
+$kind: http-request
+url: "{{base_url}}/orders/1/add_product/1"
+method: PUT
+order: 13000

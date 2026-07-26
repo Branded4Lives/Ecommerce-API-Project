@@ -1,0 +1,14 @@
+$kind: http-request
+url: "{{base_url}}/users"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "name": "Brandon",
+      "address": "123 Main Street",
+      "email": "brandon@example.com"
+    }
+order: 2000

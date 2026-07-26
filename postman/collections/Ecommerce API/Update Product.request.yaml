@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{base_url}}/products/1"
+method: PUT
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "product_name": "Mechanical Keyboard",
+      "price": 99.99
+    }
+order: 10000

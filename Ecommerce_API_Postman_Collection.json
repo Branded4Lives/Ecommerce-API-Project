@@ -1,0 +1,176 @@
+{
+  "info": {
+    "name": "Ecommerce API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Home",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/"
+      }
+    },
+    {
+      "name": "Create User",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Brandon\",\n  \"address\": \"123 Main Street\",\n  \"email\": \"brandon@example.com\"\n}"
+        },
+        "url": "{{base_url}}/users"
+      }
+    },
+    {
+      "name": "Get All Users",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/users"
+      }
+    },
+    {
+      "name": "Get User By ID",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/users/1"
+      }
+    },
+    {
+      "name": "Update User",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Brandon Updated\",\n  \"address\": \"456 Oak Avenue\",\n  \"email\": \"brandon.updated@example.com\"\n}"
+        },
+        "url": "{{base_url}}/users/1"
+      }
+    },
+    {
+      "name": "Delete User",
+      "request": {
+        "method": "DELETE",
+        "url": "{{base_url}}/users/1"
+      }
+    },
+    {
+      "name": "Create Product",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"product_name\": \"Keyboard\",\n  \"price\": 79.99\n}"
+        },
+        "url": "{{base_url}}/products"
+      }
+    },
+    {
+      "name": "Get All Products",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/products"
+      }
+    },
+    {
+      "name": "Get Product By ID",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/products/1"
+      }
+    },
+    {
+      "name": "Update Product",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"product_name\": \"Mechanical Keyboard\",\n  \"price\": 99.99\n}"
+        },
+        "url": "{{base_url}}/products/1"
+      }
+    },
+    {
+      "name": "Delete Product",
+      "request": {
+        "method": "DELETE",
+        "url": "{{base_url}}/products/1"
+      }
+    },
+    {
+      "name": "Create Order",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"user_id\": 1,\n  \"order_date\": \"2026-07-23T18:00:00\"\n}"
+        },
+        "url": "{{base_url}}/orders"
+      }
+    },
+    {
+      "name": "Add Product To Order",
+      "request": {
+        "method": "PUT",
+        "url": "{{base_url}}/orders/1/add_product/1"
+      }
+    },
+    {
+      "name": "Remove Product From Order",
+      "request": {
+        "method": "DELETE",
+        "url": "{{base_url}}/orders/1/remove_product/1"
+      }
+    },
+    {
+      "name": "Get Orders For User",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/orders/user/1"
+      }
+    },
+    {
+      "name": "Get Products For Order",
+      "request": {
+        "method": "GET",
+        "url": "{{base_url}}/orders/1/products"
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://127.0.0.1:5000"
+    }
+  ]
+}

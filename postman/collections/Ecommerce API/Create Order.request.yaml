@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{base_url}}/orders"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "user_id": 1,
+      "order_date": "2026-07-23T18:00:00"
+    }
+order: 12000
